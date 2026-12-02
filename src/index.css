@@ -1,0 +1,205 @@
+@import "tailwindcss";
+
+/* Enable class-based dark mode in Tailwind CSS v4 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Global Styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: white;
+  color: #111827;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background-color: #e879f9;
+  color: white;
+}
+
+/* Smooth Theme Transition */
+body,
+header,
+section,
+footer,
+nav,
+input,
+article,
+button {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* ==================================
+   DARK MODE GLOBAL STYLES
+================================== */
+
+html.dark body {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+/* White Backgrounds */
+html.dark .bg-white,
+html.dark .bg-white\/95 {
+  background-color: #1f2937;
+}
+
+/* Gray Backgrounds */
+html.dark .bg-gray-50 {
+  background-color: #111827;
+}
+
+html.dark .bg-gray-100 {
+  background-color: #374151;
+}
+
+/* Text Colors */
+html.dark .text-gray-900 {
+  color: #f9fafb;
+}
+
+html.dark .text-gray-700 {
+  color: #e5e7eb;
+}
+
+html.dark .text-gray-600 {
+  color: #d1d5db;
+}
+
+html.dark .text-gray-500 {
+  color: #9ca3af;
+}
+
+html.dark .text-gray-400 {
+  color: #9ca3af;
+}
+
+/* Borders */
+html.dark .border-gray-100,
+html.dark .border-gray-200 {
+  border-color: #374151;
+}
+
+/* Header */
+html.dark header {
+  background-color: rgba(31, 41, 55, 0.96);
+  border-color: #374151;
+}
+
+/* Search Input */
+html.dark input {
+  background-color: #111827;
+  color: #f9fafb;
+  border-color: #4b5563;
+}
+
+html.dark input::placeholder {
+  color: #9ca3af;
+}
+
+/* Hero Background */
+html.dark #home {
+  background-image: none;
+  background-color: #1f2937;
+}
+
+/* Categories Background */
+html.dark #categories {
+  background-color: #111827;
+}
+
+/* Products Background */
+html.dark #products {
+  background-color: #111827;
+}
+
+/* Product Cards */
+html.dark #products .group {
+  background-color: #1f2937;
+  border-color: #374151;
+}
+
+/* Product Images Background */
+html.dark #products .bg-gray-50 {
+  background-color: #374151;
+}
+
+/* Benefits Background */
+html.dark #about {
+  background-color: #111827;
+}
+
+/* Benefits Cards */
+html.dark #about .group {
+  background-image: none;
+  background-color: #1f2937;
+  border-color: #374151;
+}
+
+/* Newsletter Background */
+html.dark .from-pink-50 {
+  --tw-gradient-from: #1f2937;
+}
+
+html.dark .to-purple-100 {
+  --tw-gradient-to: #111827;
+}
+
+/* Footer */
+html.dark footer {
+  background-color: #030712;
+}
+
+/* Mobile Navigation */
+html.dark nav {
+  background-color: #1f2937;
+}
+
+/* Empty Product Message */
+html.dark #products .bg-white {
+  background-color: #1f2937;
+}
+
+/* Hover Effects */
+html.dark .hover\:bg-fuchsia-100:hover {
+  background-color: #581c87;
+  color: white;
+}
+
+/* Scrollbar */
+html.dark {
+  scrollbar-color: #6b21a8 #111827;
+}
+
+/* ==================================
+   RESPONSIVE
+================================== */
+
+@media (max-width: 640px) {
+  html {
+    scroll-padding-top: 75px;
+  }
+}
